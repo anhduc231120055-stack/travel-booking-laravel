@@ -1,0 +1,163 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply antialiased;
+    }
+}
+
+@layer components {
+    .public-shell {
+        @apply min-h-screen bg-[radial-gradient(circle_at_top,_rgba(16,185,129,0.12),_transparent_28%),radial-gradient(circle_at_bottom_right,_rgba(14,165,233,0.10),_transparent_24%),linear-gradient(180deg,_#f6fbf8,_#ecfdf5_24%,_#f8fafc_55%,_#f1f5f9)];
+    }
+
+    .public-shell-dark {
+        @apply min-h-screen bg-[radial-gradient(circle_at_top,_rgba(16,185,129,0.18),_transparent_25%),radial-gradient(circle_at_bottom_right,_rgba(14,165,233,0.14),_transparent_22%),linear-gradient(180deg,_#02120f,_#05241c_28%,_#0f172a_68%,_#020617)];
+    }
+
+    .public-container {
+        @apply mx-auto max-w-7xl px-5 sm:px-6 lg:px-8;
+    }
+
+    .glass-panel {
+        @apply rounded-[28px] border border-white/60 bg-white/80 shadow-[0_24px_60px_-24px_rgba(15,23,42,0.20)] backdrop-blur;
+    }
+
+    .glass-panel-dark {
+        @apply rounded-[28px] border border-white/10 bg-white/5 shadow-[0_24px_60px_-24px_rgba(15,23,42,0.55)] backdrop-blur;
+    }
+
+    .section-kicker {
+        @apply text-xs font-semibold uppercase tracking-[0.34em] text-emerald-700;
+    }
+
+    .section-kicker-dark {
+        @apply text-xs font-semibold uppercase tracking-[0.34em] text-emerald-300;
+    }
+
+    .cta-primary {
+        @apply inline-flex items-center justify-center rounded-full bg-slate-950 px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-slate-800;
+    }
+
+    .cta-emerald {
+        @apply inline-flex items-center justify-center rounded-full bg-emerald-400 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:-translate-y-0.5 hover:bg-emerald-300;
+    }
+
+    .cta-secondary {
+        @apply inline-flex items-center justify-center rounded-full border border-slate-300 bg-white/70 px-5 py-3 text-sm font-semibold text-slate-800 transition hover:-translate-y-0.5 hover:border-slate-400 hover:bg-white;
+    }
+
+    .cta-secondary-dark {
+        @apply inline-flex items-center justify-center rounded-full border border-white/15 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:bg-white/10;
+    }
+
+    .soft-badge {
+        @apply inline-flex items-center rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-emerald-700;
+    }
+
+    .status-chip {
+        @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em];
+    }
+
+    .info-card {
+        @apply rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_22px_54px_-30px_rgba(15,23,42,0.28)];
+    }
+
+    .info-card-dark {
+        @apply rounded-3xl border border-white/10 bg-white/5 p-6 shadow-[0_22px_54px_-30px_rgba(15,23,42,0.5)];
+    }
+
+    .metric-card {
+        @apply rounded-[24px] border border-slate-200/80 bg-white px-5 py-5 shadow-[0_18px_40px_-28px_rgba(15,23,42,0.35)];
+    }
+
+    .app-shell {
+        @apply min-h-screen bg-[radial-gradient(circle_at_top,_rgba(16,185,129,0.10),_transparent_24%),radial-gradient(circle_at_right,_rgba(14,165,233,0.08),_transparent_22%),linear-gradient(180deg,_#f8fafc,_#eefcf5_28%,_#f8fafc_62%,_#f1f5f9)];
+    }
+
+    .app-navbar {
+        @apply relative z-[80] border-b border-white/70 bg-white/75 backdrop-blur;
+    }
+
+    .nav-pill {
+        @apply inline-flex items-center rounded-full px-4 py-2 text-sm font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-950;
+    }
+
+    .nav-pill-active {
+        @apply bg-slate-950 text-white hover:bg-slate-900 hover:text-white;
+    }
+
+    .surface-card {
+        @apply rounded-[30px] border border-white/70 bg-white/90 shadow-[0_24px_54px_-34px_rgba(15,23,42,0.24)] backdrop-blur;
+    }
+
+    .page-toolbar {
+        @apply flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between;
+    }
+
+    .filter-panel {
+        @apply rounded-[28px] border border-white/70 bg-white/90 p-5 shadow-[0_22px_48px_-32px_rgba(15,23,42,0.28)] backdrop-blur sm:p-6;
+    }
+
+    .admin-item-card {
+        @apply rounded-[28px] border border-white/70 bg-white/95 p-5 shadow-[0_24px_54px_-34px_rgba(15,23,42,0.26)] transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_26px_60px_-34px_rgba(15,23,42,0.34)] sm:p-6;
+    }
+
+    .field-control {
+        @apply mt-2 w-full rounded-2xl border-slate-300 bg-white text-sm shadow-sm transition focus:border-emerald-500 focus:ring-emerald-500;
+    }
+
+    .dark-field-control {
+        @apply mt-2 w-full rounded-2xl border-white/10 bg-white/5 text-sm text-white shadow-inner transition placeholder:text-slate-500 focus:border-emerald-300 focus:ring-emerald-300;
+    }
+
+    .dark-field-control option {
+        @apply bg-white text-slate-900;
+    }
+
+    .muted-panel {
+        @apply rounded-[24px] border border-slate-200/80 bg-slate-50/80 p-4;
+    }
+
+    .mobile-menu-label {
+        @apply px-4 pt-3 text-xs font-semibold uppercase tracking-[0.24em] text-slate-400;
+    }
+
+    .timeline-step {
+        @apply flex min-w-[126px] flex-1 items-center gap-3 rounded-[22px] border border-slate-200 bg-white px-4 py-3 shadow-sm;
+    }
+
+    .timeline-step-active {
+        @apply border-emerald-200 bg-emerald-50;
+    }
+
+    .timeline-step-waiting {
+        @apply border-slate-200 bg-slate-50 text-slate-500;
+    }
+
+    .timeline-dot {
+        @apply flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-slate-200 text-xs font-bold text-slate-600;
+    }
+
+    .timeline-dot-active {
+        @apply bg-emerald-500 text-white;
+    }
+
+    .empty-state {
+        @apply rounded-[28px] border border-dashed border-slate-300 bg-white/80 p-8 text-center shadow-sm sm:p-10;
+    }
+
+    .icon-bubble {
+        @apply inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-100 text-lg font-semibold text-emerald-700;
+    }
+
+    .auth-shell {
+        @apply min-h-screen bg-[radial-gradient(circle_at_top,_rgba(16,185,129,0.14),_transparent_28%),radial-gradient(circle_at_bottom_right,_rgba(14,165,233,0.12),_transparent_24%),linear-gradient(180deg,_#f8fafc,_#f0fdf4_26%,_#f8fafc_58%,_#e2e8f0)];
+    }
+
+    .auth-card {
+        @apply w-full overflow-hidden rounded-[30px] border border-white/70 bg-white/90 px-6 py-7 shadow-[0_28px_60px_-30px_rgba(15,23,42,0.26)] backdrop-blur sm:px-8 sm:py-8;
+    }
+}
